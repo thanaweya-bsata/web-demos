@@ -44,13 +44,13 @@ footer{background:var(--dark);color:#fff;text-align:center;padding:18px;font-siz
 </head>
 <body>
 <div class="pv-banner">معاينة غير رسمية - نموذج من إعداد خدمة تصميم مواقع العيادات لعرض الفكرة. الأسماء والبيانات في هذه الصفحة تجريبية ولا تخص أي عيادة أو مكتب حقيقي.</div>
-<div class="topbar"><b>🦷 عيادة الابتسامة</b><span><a class="btn btn-wa" href="https://wa.me/201068035516" target="_blank">واتساب</a> <a class="btn btn-call" href="tel:+201068035516">اتصل</a></span></div>
+<div class="topbar"><b>🦷 عيادة الابتسامة</b><span></span></div>
 
 <div class="hero">
-<span class="badge">حجز أونلاين خلال دقيقة</span>
+<span class="badge">معاينة تصميم</span>
 <h1>ابتسامة صحية تبدأ من هنا</h1>
-<p>عيادة الابتسامة لطب وتجميل الأسنان — أحدث الأجهزة، تعقيم كامل، وحجز بدون انتظار. احجز كشفك الآن وابعت لنا على واتساب.</p>
-<a class="btn btn-wa" href="#book">احجز كشفك</a>
+<p>عيادة الابتسامة لطب وتجميل الأسنان — نموذج تصميم تجريبي. تُضاف البيانات الحقيقية بعد اعتماد العيادة.</p>
+<a class="btn btn-wa" href="#book">الحجز والتواصل</a>
 <a class="btn btn-call" href="#services" style="border-color:#fff;color:#fff;background:transparent">خدماتنا</a>
 </div>
 
@@ -58,10 +58,10 @@ footer{background:var(--dark);color:#fff;text-align:center;padding:18px;font-siz
 <h2>خدماتنا</h2>
 <div class="grid">
 <div class="card"><div class="ic">🪥</div><h3>تنظيف وتلميع</h3>إزالة الجير والتصبغات وتلميع الأسنان في جلسة واحدة.</div>
-<div class="card"><div class="ic">🦷</div><h3>حشو وعلاج جذور</h3>حشو تجميلي بلون السنة وعلاج عصب بدون ألم.</div>
-<div class="card"><div class="ic">😁</div><h3>تقويم الأسنان</h3>تقويم معدني وشفاف بخطط تقسيط مريحة.</div>
-<div class="card"><div class="ic">✨</div><h3>تبييض الأسنان</h3>تبييض بالليزر لنتيجة أوضح من أول جلسة.</div>
-<div class="card"><div class="ic">🔩</div><h3>زراعة الأسنان</h3>زراعة فورية وتقليدية بضمان طويل.</div>
+<div class="card"><div class="ic">🦷</div><h3>حشو وعلاج جذور</h3>حشو تجميلي وعلاج عصب.</div>
+<div class="card"><div class="ic">😁</div><h3>تقويم الأسنان</h3>تقويم معدني وشفاف.</div>
+<div class="card"><div class="ic">✨</div><h3>تبييض الأسنان</h3>تبييض بالليزر.</div>
+<div class="card"><div class="ic">🔩</div><h3>زراعة الأسنان</h3>زراعة فورية وتقليدية.</div>
 <div class="card"><div class="ic">👶</div><h3>أسنان الأطفال</h3>متابعة وحشو أسنان الأطفال في جو ودود.</div>
 </div>
 </section>
@@ -72,7 +72,7 @@ footer{background:var(--dark);color:#fff;text-align:center;padding:18px;font-siz
 <div class="avatar">👨‍⚕️</div>
 <div>
 <h3 style="color:var(--dark);margin-bottom:4px">د. محمد سامي</h3>
-<p><b>أخصائي طب وتجميل الأسنان</b> — ماجستير طب الأسنان، جامعة القاهرة. خبرة أكثر من 12 سنة في التقويم والزراعة وتجميل الابتسامة، وعضو الجمعية المصرية لطب الأسنان.</p>
+<p><b>أخصائي طب وتجميل الأسنان</b> — تُضاف السيرة والاعتمادات بعد اعتماد العيادة.</p>
 </div>
 </div>
 </section>
@@ -82,21 +82,13 @@ footer{background:var(--dark);color:#fff;text-align:center;padding:18px;font-siz
 <div class="hours">
 <div><span>السبت — الخميس</span><b>11 صباحاً — 9 مساءً</b></div>
 <div><span>الجمعة</span><b>5 مساءً — 9 مساءً</b></div>
-<div><span>حالات الطوارئ</span><b>على مدار اليوم عبر واتساب</b></div>
+<div><span>حالات الطوارئ</span><b>بحسب التوفر</b></div>
 </div>
 </section>
 
 <section id="book">
-<h2>احجز كشفك</h2>
-<form onsubmit="return sendWA(event)">
-<label>الاسم</label><input id="f-name" required placeholder="اكتب اسمك">
-<label>رقم الموبايل</label><input id="f-phone" required inputmode="tel" placeholder="01xxxxxxxxx">
-<label>الخدمة المطلوبة</label>
-<select id="f-service"><option>كشف عام</option><option>تنظيف وتلميع</option><option>حشو / علاج جذور</option><option>تقويم</option><option>تبييض</option><option>زراعة</option><option>أسنان أطفال</option></select>
-<label>اليوم المناسب ليك</label><input id="f-day" placeholder="مثال: السبت مساءً">
-<button class="btn btn-main" type="submit">تأكيد الحجز على واتساب</button>
-<p style="font-size:.85rem;color:#5a7b83;margin-top:10px;text-align:center">هيتم تحويلك لواتساب برسالة جاهزة فيها بيانات الحجز.</p>
-</form>
+<h2>الحجز والتواصل</h2>
+<div class="pv-note">زر الحجز يعمل في النسخة المدفوعة.</div>
 </section>
 
 <section>
@@ -105,14 +97,7 @@ footer{background:var(--dark);color:#fff;text-align:center;padding:18px;font-siz
 <p style="text-align:center;margin-top:10px">📍 شارع الجمهورية، بجوار محطة المترو — القاهرة</p>
 </section>
 
-<a class="float-wa" href="https://wa.me/201068035516" target="_blank" aria-label="واتساب">💬</a>
-<footer>عيادة الابتسامة لطب الأسنان © 2026 — للحجز والاستفسار: 01068035516</footer>
+<footer>معاينة غير رسمية من إعداد خدمة تصميم مواقع العيادات. للتواصل مع الخدمة: <a href="tel:+201068035516" style="color:#fff"><bdi dir="ltr">01068035516</bdi></a></footer>
 
-<script>
-function sendWA(e){e.preventDefault();
-var n=document.getElementById('f-name').value,p=document.getElementById('f-phone').value,s=document.getElementById('f-service').value,d=document.getElementById('f-day').value;
-var msg='حجز كشف في عيادة الابتسامة%0aالاسم: '+encodeURIComponent(n)+'%0aالموبايل: '+encodeURIComponent(p)+'%0aالخدمة: '+encodeURIComponent(s)+'%0aاليوم المناسب: '+encodeURIComponent(d||'أي وقت');
-window.open('https://wa.me/201068035516?text='+msg,'_blank');return false}
-</script>
 </body>
 </html>
